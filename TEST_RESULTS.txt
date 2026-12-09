@@ -1,0 +1,19 @@
+test_explicit_acceptance_failed_beats_tool_completed (test_normalize_receipts.TestCompletionVsAcceptance.test_explicit_acceptance_failed_beats_tool_completed) ... ok
+test_explicit_acceptance_passed_is_accepted (test_normalize_receipts.TestCompletionVsAcceptance.test_explicit_acceptance_passed_is_accepted) ... ok
+test_tool_completed_is_not_accepted (test_normalize_receipts.TestCompletionVsAcceptance.test_tool_completed_is_not_accepted) ... ok
+test_same_content_different_receipt_id_counted_once (test_normalize_receipts.TestDuplicates.test_same_content_different_receipt_id_counted_once) ... ok
+test_same_receipt_id_counted_once (test_normalize_receipts.TestDuplicates.test_same_receipt_id_counted_once) ... ok
+test_elapsed_beyond_timeout_becomes_timeout (test_normalize_receipts.TestFailureAndTimeout.test_elapsed_beyond_timeout_becomes_timeout) ... ok
+test_failure_preserved (test_normalize_receipts.TestFailureAndTimeout.test_failure_preserved) ... ok
+test_raw_timeout (test_normalize_receipts.TestFailureAndTimeout.test_raw_timeout) ... ok
+test_newer_update_applies_after_older (test_normalize_receipts.TestOutOfOrder.test_newer_update_applies_after_older) ... ok
+test_old_status_cannot_overwrite_new (test_normalize_receipts.TestOutOfOrder.test_old_status_cannot_overwrite_new) ... ok
+test_same_input_same_output (test_normalize_receipts.TestRepeatability.test_same_input_same_output) ... ok
+test_parent_and_dependency_preserved (test_normalize_receipts.TestStructureAndUsage.test_parent_and_dependency_preserved) ... ok
+test_per_task_usage_always_unknown (test_normalize_receipts.TestStructureAndUsage.test_per_task_usage_always_unknown) ... ok
+test_tool_totals_separate_and_not_allocated (test_normalize_receipts.TestStructureAndUsage.test_tool_totals_separate_and_not_allocated) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.002s
+
+OK
